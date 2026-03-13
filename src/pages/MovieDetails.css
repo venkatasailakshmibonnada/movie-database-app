@@ -1,0 +1,171 @@
+.details-page {
+  min-height: 100vh;
+  background: #0f0f1a;
+  padding: 24px;
+}
+
+.back-btn {
+  background: #e50914;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 24px;
+  display: inline-block;
+}
+
+.back-btn:hover {
+  background: #c0060f;
+}
+
+.movie-details-section {
+  display: flex;
+  flex-direction: row;
+  gap: 32px;
+  margin-bottom: 40px;
+}
+
+.details-poster-wrap {
+  flex-shrink: 0;
+}
+
+.details-poster {
+  width: 220px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.details-no-poster {
+  width: 220px;
+  height: 330px;
+  background: #16213e;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+}
+
+.details-info {
+  flex: 1;
+}
+
+.details-title {
+  font-size: 28px;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.details-year {
+  color: #888888;
+  font-size: 16px;
+  margin-bottom: 16px;
+}
+
+.details-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.badge {
+  background: #16213e;
+  color: #cccccc;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.badge-rating {
+  background: #1a1a2e;
+  font-size: 15px;
+}
+.badge-genre {
+  background: #0f3460;
+  color: #ffffff;
+}
+
+.field-label {
+  display: block;
+  color: #e50914;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.details-overview {
+  color: #cccccc;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.cast-section {
+  margin-top: 20px;
+}
+
+.cast-heading {
+  font-size: 22px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 16px;
+}
+
+.cast-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 16px;
+}
+
+.cast-card {
+  background: #16213e;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.cast-photo {
+  width: 100%;
+  aspect-ratio: 2/3;
+  object-fit: cover;
+}
+
+.cast-no-photo {
+  width: 100%;
+  aspect-ratio: 2/3;
+  background: #0f3460;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+}
+
+.cast-text {
+  padding: 8px;
+}
+
+.cast-name {
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.cast-character {
+  color: #888888;
+  font-size: 11px;
+}
+
+.details-error {
+  color: #888888;
+  text-align: center;
+  padding: 60px;
+  font-size: 16px;
+}

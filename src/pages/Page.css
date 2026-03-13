@@ -1,0 +1,29 @@
+.page-wrapper {
+  min-height: 100vh;
+  background: #0f0f1a;
+}
+
+.page-header {
+  padding: 32px 24px 8px;
+}
+
+.page-title {
+  font-size: 32px;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 6px;
+}
+
+.page-subtitle {
+  font-size: 15px;
+  color: #888888;
+}
+
+.page-error {
+  text-align: center;
+  color: #888888;
+  padding: 60px 24px;
+  font-size: 16px;
+}
+
+.highlight { color: #e50914; }
