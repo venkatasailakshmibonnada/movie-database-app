@@ -1,0 +1,99 @@
+.home-route-container {
+  min-height: 100vh;
+  background-color: #181818;
+  padding: 40px 0;
+}
+
+.responsive-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 30px;
+}
+
+.search-input-container {
+  display: flex;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.search-input {
+  width: 400px;
+  height: 48px;
+  border: 1px solid #475569;
+  border-radius: 8px 0 0 8px;
+  padding: 12px 16px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  color: #ffffff;
+  background-color: #333333;
+  outline: none;
+}
+
+.search-input::placeholder {
+  color: #94a3b8;
+}
+
+.search-button {
+  background-color: #03ac0e;
+  color: #ffffff;
+  border: none;
+  height: 48px;
+  width: 100px;
+  border-radius: 0 8px 8px 0;
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.search-button:hover {
+  background-color: #037a0b;
+}
+
+.movies-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+.no-movies-view {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+.no-movies-img {
+  width: 200px;
+  height: 200px;
+  margin-bottom: 20px;
+}
+
+.error-heading {
+  color: #ffffff;
+  font-family: 'Roboto', sans-serif;
+  font-size: 32px;
+  font-weight: 600;
+  margin: 0 0 12px 0;
+  text-align: center;
+}
+
+.error-text {
+  color: #94a3b8;
+  font-family: 'Roboto', sans-serif;
+  font-size: 18px;
+  margin: 0;
+  text-align: center;
+  max-width: 400px;
+}
